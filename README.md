@@ -1,1 +1,1 @@
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=0xroylee&theme=0)](https://git-wrapped.com/profiles/0xroylee)
+[![@0xroylee's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=0xroylee&theme=0)](https://git-wrapped.com/2026/0xroylee)
